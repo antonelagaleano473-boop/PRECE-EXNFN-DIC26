@@ -1,6 +1,6 @@
-# Datos del estudiante
+# Datos del estudiante 
 
-- **Apellido y nombre:**
+- **Apellido y nombre:**galeano Andrea Antonela 
 - **Carrera:** Tecnicatura Superior en Preceptoría
-- **Cohorte / turno:**
-- **Fecha:**
+- **Cohorte / turno:**intensivo 
+- **Fecha:** 17/07/2026
